@@ -5,11 +5,15 @@ import type { NextConfig } from "next";
  * script-src includes Google Translate hosts so the optional
  * "translate this site" feature keeps working; everything else is locked
  * to same-origin. 'unsafe-inline' is required by Next.js hydration scripts
- * and the Google Translate widget.
+ * and the Google Translate widget. 'unsafe-eval' is added only in
+ * development, where Next.js's webpack HMR/Fast Refresh runtime relies on
+ * eval() — without it the dev bundle throws a CSP violation, hydration
+ * never finishes, and client effects (e.g. the preloader) never run.
  */
+const isDev = process.env.NODE_ENV !== "production";
 const csp = [
   "default-src 'self'",
-  "script-src 'self' 'unsafe-inline' https://translate.google.com https://translate.googleapis.com https://translate-pa.googleapis.com",
+  `script-src 'self' 'unsafe-inline'${isDev ? " 'unsafe-eval'" : ""} https://translate.google.com https://translate.googleapis.com https://translate-pa.googleapis.com`,
   "style-src 'self' 'unsafe-inline' https://www.gstatic.com https://fonts.googleapis.com",
   "img-src 'self' data: blob: https://fonts.gstatic.com https://www.gstatic.com https://translate.googleapis.com https://translate.google.com https://www.google.com",
   "font-src 'self' data: https://fonts.gstatic.com",
