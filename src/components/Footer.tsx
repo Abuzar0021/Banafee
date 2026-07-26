@@ -8,6 +8,8 @@ import Wordmark from "./Wordmark";
 export default function Footer() {
   const { dict } = useLang();
   const year = new Date().getFullYear();
+  const waHref = `https://wa.me/${dict.contact.whatsapp.replace(/\D/g, "")}`;
+  const emailHref = `mailto:${dict.contact.email}`;
 
   return (
     <footer className="relative border-t border-gold/15 bg-coal">
@@ -48,12 +50,17 @@ export default function Footer() {
           <ul className="space-y-3 text-sm text-mist">
             <li>{dict.contact.address}</li>
             <li>
-              <a href="tel:+60177171177" className="hover:text-gold transition-colors">
-                {dict.contact.phone}
+              <a
+                href={waHref}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="hover:text-gold transition-colors"
+              >
+                {dict.contact.whatsapp}
               </a>
             </li>
             <li>
-              <a href="mailto:admin@banafeemart.com" className="hover:text-gold transition-colors">
+              <a href={emailHref} className="hover:text-gold transition-colors">
                 {dict.contact.email}
               </a>
             </li>

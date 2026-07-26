@@ -6,20 +6,22 @@ import SectionHead from "../SectionHead";
 export default function Contact() {
   const { dict } = useLang();
   const c = dict.contact;
+  const waHref = `https://wa.me/${c.whatsapp.replace(/\D/g, "")}`;
+  const emailHref = `mailto:${c.email}`;
 
   const cards = [
     {
       label: c.addressLabel,
       value: c.address,
-      href: "https://maps.google.com/?q=Lot+108+Jalan+Ampang+50450+Kuala+Lumpur",
+      href: "https://maps.google.com/?q=Lot+9022+Jalan+Dato+Abdullah+Tahir+Taman+Abad+80300+Johor+Bahru+Johor",
       icon: (
         <path d="M12 21s-7-5.1-7-11a7 7 0 1 1 14 0c0 5.9-7 11-7 11Zm0-8.5a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5Z" />
       ),
     },
     {
-      label: c.phoneLabel,
-      value: c.phone,
-      href: "tel:+60177171177",
+      label: c.whatsappLabel,
+      value: c.whatsapp,
+      href: waHref,
       icon: (
         <path d="M5 4h4l2 5-2.5 1.5a12 12 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z" />
       ),
@@ -27,7 +29,7 @@ export default function Contact() {
     {
       label: c.emailLabel,
       value: c.email,
-      href: "mailto:admin@banafeemart.com",
+      href: emailHref,
       icon: (
         <>
           <rect x="3" y="5" width="18" height="14" rx="1" />
@@ -65,19 +67,19 @@ export default function Contact() {
 
       <div className="mt-14 text-center" data-reveal>
         <p className="text-[0.7rem] tracking-[0.26em] uppercase text-ash">
-          {c.hoursLabel} — {c.hours}
+          {c.hoursLabel} · {c.hours}
         </p>
         <div className="mt-8 flex justify-center gap-4">
           <a
-            href="https://wa.me/60177171177"
+            href={waHref}
             target="_blank"
             rel="noopener noreferrer"
             className="btn-gold"
           >
-            WhatsApp
+            {c.whatsappCta}
           </a>
-          <a href="mailto:admin@banafeemart.com" className="btn-ghost">
-            Email
+          <a href={emailHref} className="btn-ghost">
+            {c.emailLabel}
           </a>
         </div>
       </div>

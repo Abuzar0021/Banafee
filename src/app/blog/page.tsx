@@ -8,7 +8,7 @@ export const revalidate = 300;
 export const metadata: Metadata = {
   title: "News & Stories",
   description:
-    "The latest news, openings and stories from Banafee — Banafee Xpress and Banafee Mart.",
+    "The latest news, openings and stories from Banafee. Banafee Xpress and Banafee Mart.",
   alternates: { canonical: "/blog" },
 };
 

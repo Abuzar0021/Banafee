@@ -11,7 +11,7 @@ export default function NewsTeaser({ posts }: { posts: PostMeta[] }) {
   const n = dict.news;
 
   return (
-    <section id="news" className="relative bg-coal py-24 md:py-32">
+    <section id="news" className="relative bg-coal py-24 md:py-36">
       <div className="gold-hairline absolute top-0 left-0 right-0" data-line />
       <div className="mx-auto max-w-7xl px-5 md:px-8">
         <SectionHead eyebrow={n.eyebrow} title={n.title} />

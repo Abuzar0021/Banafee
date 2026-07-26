@@ -10,6 +10,7 @@ export default function Hero() {
   const rootRef = useRef<HTMLElement>(null);
 
   useEffect(() => {
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
     const ctx = gsap.context(() => {
       gsap
         .timeline({ defaults: { ease: "power4.out" } })
@@ -61,7 +62,7 @@ export default function Hero() {
       </div>
 
       <div className="relative z-20 mx-auto max-w-5xl px-5 pt-24 pb-20 text-center">
-        <p className="hero-eyebrow text-[0.68rem] md:text-xs tracking-[0.42em] uppercase text-gold">
+        <p className="hero-eyebrow text-[0.6rem] md:text-xs tracking-[0.18em] sm:tracking-[0.3em] md:tracking-[0.42em] uppercase text-gold">
           {dict.hero.eyebrow}
         </p>
         <h1 className="hero-title notranslate font-display mt-6 text-[17vw] leading-[0.95] font-bold tracking-[0.06em] text-gold-gradient text-gold-shimmer md:text-[9.5rem]">

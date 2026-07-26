@@ -12,6 +12,11 @@ export default function Preloader() {
       setShow(false);
       return;
     }
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      sessionStorage.setItem("bnf-loaded", "1");
+      setShow(false);
+      return;
+    }
     const el = rootRef.current!;
     const letters = el.querySelectorAll(".pl-letter");
     const tl = gsap.timeline({

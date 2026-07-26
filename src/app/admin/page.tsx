@@ -4,9 +4,11 @@ import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import Link from "next/link";
 import { marked } from "marked";
 import type { Post, PostMeta } from "@/lib/posts";
+import ContentEditor from "./ContentEditor";
+import { api } from "./api";
+import { useMedia, MediaPicker } from "./MediaPicker";
 
-type MediaFile = { name: string; url: string };
-type View = "posts" | "media";
+type View = "posts" | "media" | "content";
 
 const emptyPost = (): Post => ({
   slug: "",
@@ -17,13 +19,6 @@ const emptyPost = (): Post => ({
   tags: [],
   content: "",
 });
-
-async function api<T>(url: string, init?: RequestInit): Promise<T> {
-  const res = await fetch(url, init);
-  const data = await res.json().catch(() => ({}));
-  if (!res.ok) throw new Error((data as { error?: string }).error || `Request failed (${res.status})`);
-  return data as T;
-}
 
 export default function AdminPage() {
   const [checked, setChecked] = useState(false);
@@ -144,7 +139,7 @@ function Dashboard({ onLogout }: { onLogout: () => void }) {
           </p>
         </div>
         <div className="flex items-center gap-3">
-          {(["posts", "media"] as View[]).map((v) => (
+          {(["content", "posts", "media"] as View[]).map((v) => (
             <button
               key={v}
               onClick={() => {
@@ -157,7 +152,7 @@ function Dashboard({ onLogout }: { onLogout: () => void }) {
                   : "border-gold/20 text-mist hover:border-gold/50"
               }`}
             >
-              {v === "posts" ? "Blog Posts" : "Media"}
+              {v === "posts" ? "Blog Posts" : v === "media" ? "Media" : "Site Content"}
             </button>
           ))}
           <Link href="/" className="px-5 py-2.5 text-[0.7rem] tracking-[0.24em] uppercase border border-gold/20 text-mist hover:border-gold/50 transition-colors">
@@ -169,6 +164,7 @@ function Dashboard({ onLogout }: { onLogout: () => void }) {
         </div>
       </div>
 
+      {view === "content" && <ContentEditor />}
       {view === "posts" &&
         (editing ? (
           <PostEditor post={editing} onDone={() => setEditing(null)} />
@@ -224,7 +220,7 @@ function PostList({ onEdit }: { onEdit: (p: Post) => void }) {
       {!posts ? (
         <p className="text-mist">Loading…</p>
       ) : posts.length === 0 ? (
-        <p className="text-mist">No posts yet — create your first one.</p>
+        <p className="text-mist">No posts yet. Create your first one.</p>
       ) : (
         <div className="divide-y divide-gold/10 border border-gold/15">
           {posts.map((p) => (
@@ -239,6 +235,7 @@ function PostList({ onEdit }: { onEdit: (p: Post) => void }) {
                 <a
                   href={`/blog/${p.slug}`}
                   target="_blank"
+                  rel="noopener noreferrer"
                   className="border border-gold/20 px-4 py-2 text-[0.66rem] tracking-[0.2em] uppercase text-mist hover:border-gold/60 transition-colors"
                 >
                   View
@@ -442,18 +439,6 @@ function PostEditor({ post, onDone }: { post: Post; onDone: () => void }) {
 
 /* ---------------- Media ---------------- */
 
-function useMedia() {
-  const [files, setFiles] = useState<MediaFile[] | null>(null);
-  const [error, setError] = useState("");
-  const load = useCallback(() => {
-    api<{ files: MediaFile[] }>("/api/admin/media")
-      .then((d) => setFiles(d.files.sort((a, b) => (a.name < b.name ? 1 : -1))))
-      .catch((e) => setError(e.message));
-  }, []);
-  useEffect(load, [load]);
-  return { files, error, load };
-}
-
 function UploadButton({ onUploaded }: { onUploaded: () => void }) {
   const inputRef = useRef<HTMLInputElement>(null);
   const [busy, setBusy] = useState(false);
@@ -545,43 +530,3 @@ function MediaManager() {
   );
 }
 
-function MediaPicker({ onPick, onClose }: { onPick: (url: string) => void; onClose: () => void }) {
-  const { files } = useMedia();
-  const siteImages = [
-    "/images/hero-express-store.webp",
-    "/images/about-city-night.webp",
-    "/images/gallery-ampang-1.webp",
-    "/images/gallery-ciq-2.webp",
-    "/images/gallery-mart-4.webp",
-    "/images/gallery-saudi-1.webp",
-    "/images/gallery-jpo-1.webp",
-    "/images/heritage-1970.webp",
-    "/images/outlet-mall.webp",
-    "/images/outlet-foodtruck.webp",
-  ];
-  const all = [...(files ?? []).map((f) => f.url), ...siteImages];
-
-  return (
-    <div className="lightbox !z-[10001]" onClick={onClose}>
-      <div
-        className="max-h-[80vh] w-full max-w-3xl overflow-y-auto border border-gold/25 bg-coal p-6"
-        onClick={(e) => e.stopPropagation()}
-      >
-        <div className="mb-4 flex items-center justify-between">
-          <h3 className="font-display text-xl text-bone">Choose an image</h3>
-          <button onClick={onClose} className="text-gold hover:text-gold-bright">
-            ✕
-          </button>
-        </div>
-        <div className="grid grid-cols-3 gap-3 sm:grid-cols-4">
-          {all.map((url) => (
-            <button key={url} onClick={() => onPick(url)} className="group border border-gold/15 hover:border-gold/60 transition-colors">
-              {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src={url} alt="" className="aspect-[4/3] w-full object-cover" />
-            </button>
-          ))}
-        </div>
-      </div>
-    </div>
-  );
-}

@@ -209,6 +209,11 @@ body {
   width: max-content;
   animation: marquee 40s linear infinite;
 }
+/* WCAG 2.2.2 — give users a way to stop the continuous motion. */
+.marquee-track:hover,
+.marquee-track:focus-within {
+  animation-play-state: paused;
+}
 @keyframes marquee {
   to {
     transform: translateX(-50%);
@@ -440,8 +445,36 @@ body {
   outline: none;
   transition: border-color 0.3s ease;
 }
-.admin-input:focus {
-  border-color: rgba(212, 175, 106, 0.6);
+.admin-input:focus-visible {
+  border-color: var(--color-gold);
+  outline: 2px solid var(--color-gold);
+  outline-offset: 2px;
+}
+
+/* ---------- global keyboard focus ---------- */
+:focus-visible {
+  outline: 2px solid var(--color-gold);
+  outline-offset: 2px;
+  border-radius: 1px;
+}
+
+/* ---------- skip to content ---------- */
+.skip-link {
+  position: fixed;
+  top: 0.75rem;
+  left: 0.75rem;
+  z-index: 10001;
+  transform: translateY(-150%);
+  background: var(--color-gold);
+  color: var(--color-ink);
+  padding: 0.6rem 1.1rem;
+  font-size: 0.8rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  transition: transform 0.2s ease;
+}
+.skip-link:focus {
+  transform: translateY(0);
 }
 
 /* ---------- Google Translate cleanup ---------- */
@@ -461,7 +494,8 @@ font[style] {
 
 /* ---------- reduced motion ---------- */
 @media (prefers-reduced-motion: reduce) {
-  .marquee-track {
+  .marquee-track,
+  .text-gold-shimmer {
     animation: none;
   }
   html {

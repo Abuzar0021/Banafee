@@ -8,7 +8,7 @@ export default function Model() {
   const m = dict.model;
 
   return (
-    <section id="model" className="mx-auto max-w-7xl px-5 md:px-8 py-24 md:py-32">
+    <section id="model" className="mx-auto max-w-7xl px-5 md:px-8 py-24 md:py-36">
       <SectionHead eyebrow={m.eyebrow} title={m.title} sub={m.desc} center />
 
       {/* supply flow */}
