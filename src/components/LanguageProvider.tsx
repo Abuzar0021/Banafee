@@ -91,7 +91,17 @@ function loadGoogleTranslate(code: string) {
   document.body.appendChild(s);
 }
 
-export function LanguageProvider({ children }: { children: ReactNode }) {
+export function LanguageProvider({
+  children,
+  initialDictionaries,
+}: {
+  children: ReactNode;
+  /** Server-fetched content for the two stored locales (en/ms), sourced
+   * from the CMS with a bundled fallback — see src/lib/site-content.ts.
+   * Auto-translated locales are unaffected; they're driven by the Google
+   * Translate widget below, not by this data. */
+  initialDictionaries: { en: Dict; ms: Dict };
+}) {
   const [lang, setLangState] = useState("en");
 
   useEffect(() => {
@@ -131,7 +141,7 @@ export function LanguageProvider({ children }: { children: ReactNode }) {
   const isAuto = !(lang in dictionaries);
 
   return (
-    <Ctx.Provider value={{ lang, dict: dictionaries[dictLocale], setLang, isAuto }}>
+    <Ctx.Provider value={{ lang, dict: initialDictionaries[dictLocale], setLang, isAuto }}>
       {children}
     </Ctx.Provider>
   );

@@ -19,6 +19,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
   const post = await getPost(slug);
   if (!post) return {};
+  const ogImage = post.cover || "/og.jpg";
   return {
     title: post.title,
     description: post.excerpt,
@@ -28,7 +29,13 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       title: post.title,
       description: post.excerpt,
       publishedTime: post.date,
-      images: post.cover ? [{ url: post.cover }] : undefined,
+      images: [{ url: ogImage }],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: post.title,
+      description: post.excerpt,
+      images: [ogImage],
     },
   };
 }
@@ -42,13 +49,16 @@ export default async function BlogPost({ params }: Props) {
   const words = post.content.split(/\s+/).length;
   const minutes = Math.max(1, Math.round(words / 220));
 
+  const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://www.banafeemart.com";
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "BlogPosting",
     headline: post.title,
     description: post.excerpt,
     datePublished: post.date,
-    image: post.cover,
+    dateModified: post.date,
+    image: `${siteUrl}${post.cover || "/og.jpg"}`,
+    mainEntityOfPage: `${siteUrl}/blog/${post.slug}`,
     author: { "@type": "Organization", name: "Banafee" },
     publisher: { "@type": "Organization", name: "Banafee" },
   };

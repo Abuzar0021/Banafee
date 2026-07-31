@@ -8,7 +8,7 @@ export default function Problem() {
   const p = dict.problem;
 
   return (
-    <section className="mx-auto max-w-7xl px-5 md:px-8 py-24 md:py-32">
+    <section className="mx-auto max-w-7xl px-5 md:px-8 py-24 md:py-36">
       <SectionHead eyebrow={p.eyebrow} title={p.title} />
       <div className="grid gap-6 md:grid-cols-3" data-reveal-group>
         {p.items.map((item, i) => (

@@ -4,8 +4,8 @@ export default function Wordmark({ className = "" }: { className?: string }) {
       <span className="font-display font-bold tracking-[0.18em] text-gold-gradient text-xl">
         BANAFEE
       </span>
-      <span className="text-[0.5rem] tracking-[0.52em] uppercase text-ash mt-1">
-        Xpress · Mart
+      <span className="text-[0.4rem] tracking-[0.24em] uppercase text-ash mt-1 sm:text-[0.5rem] sm:tracking-[0.52em] whitespace-nowrap">
+        Restaurant · Xpress · Mart
       </span>
     </span>
   );

@@ -28,6 +28,17 @@ export default function Navbar() {
     return () => document.removeEventListener("click", close);
   }, []);
 
+  useEffect(() => {
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === "Escape") {
+        setLangOpen(false);
+        setOpen(false);
+      }
+    };
+    document.addEventListener("keydown", onKey);
+    return () => document.removeEventListener("keydown", onKey);
+  }, []);
+
   const links = [
     { href: "/#about", label: dict.nav.about },
     { href: "/#brands", label: dict.nav.brands },
@@ -49,7 +60,7 @@ export default function Navbar() {
       }`}
     >
       <div className="mx-auto max-w-7xl px-5 md:px-8 flex items-center justify-between">
-        <Link href="/" aria-label="Banafee — home">
+        <Link href="/" aria-label="Banafee · home">
           <Wordmark />
         </Link>
 
@@ -66,8 +77,8 @@ export default function Navbar() {
           <div className="relative" ref={langRef}>
             <button
               onClick={() => setLangOpen((v) => !v)}
-              className="notranslate flex items-center gap-1.5 border border-gold/30 px-3 py-2 text-[0.68rem] tracking-[0.2em] text-gold hover:border-gold/70 transition-colors"
-              aria-haspopup="listbox"
+              className="notranslate flex min-h-11 items-center gap-1.5 border border-gold/30 px-3.5 py-2.5 text-[0.68rem] tracking-[0.2em] text-gold hover:border-gold/70 transition-colors"
+              aria-haspopup="menu"
               aria-expanded={langOpen}
               aria-label={dict.misc.language}
             >
@@ -78,7 +89,11 @@ export default function Navbar() {
               {currentLabel}
             </button>
             {langOpen && (
-              <div className="notranslate absolute right-0 mt-2 w-56 max-h-96 overflow-y-auto bg-coal border border-gold/25 shadow-2xl shadow-black/60 z-50">
+              <div
+                role="menu"
+                aria-label={dict.misc.language}
+                className="notranslate absolute right-0 mt-2 w-56 max-h-96 overflow-y-auto bg-coal border border-gold/25 shadow-2xl shadow-black/60 z-50"
+              >
                 <div className="px-4 pt-3 pb-1 text-[0.6rem] tracking-[0.3em] uppercase text-ash">
                   {dict.misc.language}
                 </div>
@@ -92,7 +107,8 @@ export default function Navbar() {
                       setLang(l.code);
                       setLangOpen(false);
                     }}
-                    className={`block w-full text-left px-4 py-2 text-sm hover:bg-charcoal transition-colors ${
+                    role="menuitem"
+                    className={`block min-h-11 w-full px-4 py-2.5 text-left text-sm hover:bg-charcoal transition-colors ${
                       lang === l.code ? "text-gold" : "text-bone"
                     }`}
                   >
@@ -109,7 +125,8 @@ export default function Navbar() {
                       setLang(l.code);
                       setLangOpen(false);
                     }}
-                    className={`block w-full text-left px-4 py-2 text-sm hover:bg-charcoal transition-colors ${
+                    role="menuitem"
+                    className={`block min-h-11 w-full px-4 py-2.5 text-left text-sm hover:bg-charcoal transition-colors ${
                       lang === l.code ? "text-gold" : "text-mist"
                     }`}
                   >
@@ -126,10 +143,11 @@ export default function Navbar() {
 
           {/* mobile burger */}
           <button
-            className="lg:hidden flex flex-col gap-1.5 p-2"
+            className="lg:hidden flex min-h-11 min-w-11 flex-col items-center justify-center gap-1.5"
             onClick={() => setOpen((v) => !v)}
             aria-label="Menu"
             aria-expanded={open}
+            aria-controls="mobile-menu"
           >
             <span className={`block h-px w-6 bg-gold transition-transform ${open ? "translate-y-[3.5px] rotate-45" : ""}`} />
             <span className={`block h-px w-6 bg-gold transition-transform ${open ? "-translate-y-[3.5px] -rotate-45" : ""}`} />
@@ -137,24 +155,33 @@ export default function Navbar() {
         </div>
       </div>
 
-      {/* mobile menu */}
+      {/* mobile menu — `invisible` when closed removes it from the tab order
+          (keyboard users can't reach hidden links) while still allowing the
+          max-height/opacity slide transition. */}
       <div
-        className={`lg:hidden overflow-hidden transition-[max-height,opacity] duration-500 ${
-          open ? "max-h-[420px] opacity-100 nav-blur" : "max-h-0 opacity-0"
+        id="mobile-menu"
+        className={`lg:hidden overflow-hidden transition-[max-height,opacity,visibility] duration-500 ${
+          open
+            ? "visible max-h-[460px] opacity-100 nav-blur"
+            : "invisible max-h-0 opacity-0"
         }`}
       >
-        <nav className="flex flex-col px-6 py-4 gap-4" aria-label="Mobile">
+        <nav className="flex flex-col px-6 py-3" aria-label="Mobile">
           {links.map((l) => (
             <Link
               key={l.href}
               href={l.href}
-              className="nav-link !text-sm"
+              className="nav-link flex min-h-11 items-center !text-sm"
               onClick={() => setOpen(false)}
             >
               {l.label}
             </Link>
           ))}
-          <Link href="/#contact" className="btn-gold w-fit !py-2.5 !px-5" onClick={() => setOpen(false)}>
+          <Link
+            href="/#contact"
+            className="btn-gold mt-3 w-fit !py-2.5 !px-5"
+            onClick={() => setOpen(false)}
+          >
             {dict.nav.franchise}
           </Link>
         </nav>

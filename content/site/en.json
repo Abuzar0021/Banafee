@@ -1,0 +1,565 @@
+{
+  "meta": {
+    "title": "Banafee · Where Quality Meets Trust | Halal Food & Retail Group",
+    "description": "Banafee is a Malaysian halal food & retail group. Banafee Xpress fast-casual dining and Banafee Mart curated halal grocery. A family heritage since 1970, growing towards 100 outlets across Asia Pacific."
+  },
+  "nav": {
+    "about": "About",
+    "brands": "Brands",
+    "heritage": "Heritage",
+    "leadership": "Leadership",
+    "market": "Market",
+    "expansion": "Expansion",
+    "gallery": "Gallery",
+    "news": "News",
+    "contact": "Contact",
+    "franchise": "Franchise With Us"
+  },
+  "hero": {
+    "eyebrow": "Since 1970 · Johor Bahru · Kuala Lumpur · Halal Certified",
+    "tagline": "Where Quality Meets Trust",
+    "sub": "Honest halal food and curated retail, crafted fresh, served fast, built to bring people together.",
+    "cta1": "Discover Our Story",
+    "cta2": "Franchise Opportunities",
+    "scroll": "Scroll to explore"
+  },
+  "marquee": [
+    "Freshness First",
+    "Halal Integrity",
+    "Speed & Convenience",
+    "Global Mindset, Local Flavor",
+    "Sustainability & Responsibility"
+  ],
+  "about": {
+    "eyebrow": "About Us",
+    "title": "Good food should be fast, fresh & full of heart.",
+    "p1": "At Banafee, we believe good food should be fast, fresh, and full of heart. Whether you're dining at Banafee Xpress or shopping at Banafee Mart, our goal is the same: to serve honest, halal food that brings people together.",
+    "p2": "Our chefs craft every dish using high-quality ingredients from trusted sources, ensuring cleanliness, flavor, and integrity in every bite. Banafee Xpress offers fast-casual meals with a home-cooked feel, while Banafee Mart provides a carefully selected range of halal products, from fresh bakery items to ready-made meals and pantry essentials.",
+    "facts": [
+      {
+        "value": 1970,
+        "prefix": "",
+        "suffix": "",
+        "label": "Heritage since"
+      },
+      {
+        "value": 2,
+        "prefix": "",
+        "suffix": "",
+        "label": "Flagship brands"
+      },
+      {
+        "value": 100,
+        "prefix": "",
+        "suffix": "",
+        "label": "Outlets · 2-year target"
+      },
+      {
+        "value": 2,
+        "prefix": "$",
+        "suffix": "T",
+        "label": "Global halal market"
+      }
+    ],
+    "founderFact": "Founded by the late Sheikh Abu Bakar bin Ahmad Banafee and carried forward by founder Shakib Abu Bakar Banafee, with executive directors Abu Bakar Banafee bin Shakib and Davi Banafee bin Shakib, two generations of family leadership.",
+    "companies": "Banafee Enterprise Sdn. Bhd. 200201001743 (569406-K) · Banafee Express Sdn. Bhd. 202001039764 (1396085-H)"
+  },
+  "mission": {
+    "eyebrow": "Mission Statement",
+    "missionTitle": "Mission",
+    "mission": "To serve happiness through fresh, healthy & affordable food that everyone can enjoy.",
+    "visionTitle": "Vision",
+    "vision": "To be Asia Pacific's leading food service brand, providing quality products globally.",
+    "valuesTitle": "Values",
+    "values": [
+      {
+        "name": "Freshness First",
+        "desc": "Made fresh daily from high-quality, responsibly sourced ingredients."
+      },
+      {
+        "name": "Halal Integrity",
+        "desc": "Uncompromising halal standards, cleanliness and trust in every bite."
+      },
+      {
+        "name": "Speed & Convenience",
+        "desc": "Fast-casual service designed around modern, busy urban life."
+      },
+      {
+        "name": "Global Mindset, Local Flavor",
+        "desc": "Malaysian fusion taste built to travel the world."
+      },
+      {
+        "name": "Sustainability & Responsibility",
+        "desc": "Doing business with heart, for people and the planet."
+      }
+    ]
+  },
+  "problem": {
+    "eyebrow": "The Gap We Close",
+    "title": "Urban cities deserve better food choices.",
+    "items": [
+      {
+        "title": "Fresh, not processed",
+        "desc": "In busy cities, people struggle to find quick, fresh, affordable natural food. Many settle for processed fast food. The demand for responsibly sourced meals made fresh daily is clear."
+      },
+      {
+        "title": "One-stop halal",
+        "desc": "For daily halal essentials, customers must visit multiple stores or compromise with limited options. There is no one-stop shop offering trusted groceries, fresh meals, and a curated experience."
+      },
+      {
+        "title": "Speed and quality",
+        "desc": "Urban dwellers face a tough choice: processed fast food or expensive, high-quality meals. Banafee delivers an option that offers both speed and quality."
+      }
+    ]
+  },
+  "brands": {
+    "eyebrow": "Our Brands",
+    "title": "Two brands. One promise.",
+    "xpress": {
+      "name": "Banafee Xpress",
+      "tag": "Fast & Affordable Malaysian Food",
+      "desc": "Fast-casual halal meals with a home-cooked feel. The Express line serves fast Malaysian food at affordable prices with time-saving non-contact ordering kiosks, while the Gourmet line brings Malaysian fusion food to a lifestyle concept café built on environment and ambience for urban city living.",
+      "points": [
+        "Express · quick, affordable, kiosk-ordered",
+        "Gourmet · fusion lifestyle café",
+        "Coffee & ice cream concepts"
+      ]
+    },
+    "mart": {
+      "name": "Banafee Mart",
+      "tag": "Curated Halal Retail",
+      "desc": "A carefully selected range of halal products, from fresh bakery items to ready-made meals and pantry essentials. A modern, one-stop halal experience where every product is chosen for cleanliness, quality and trust.",
+      "points": [
+        "Fresh bakery & butchery",
+        "Ready-made meals",
+        "Daily halal essentials"
+      ]
+    }
+  },
+  "heritage": {
+    "eyebrow": "Our Heritage",
+    "title": "From an art gallery to a food legacy.",
+    "story": "Banafee's history began with the late Sheikh Abu Bakar bin Ahmad Banafee, an art activist who opened the Malay Art Gallery in Singapore in the 70s. A graduate of Nanyang University of Art, Singapore, he furthered his art in Europe and was actively involved in establishments in Johor Bahru such as the Johor Malay Chamber of Commerce. From an artist, he transformed his career into food establishments, and a family legacy was born.",
+    "timeline": [
+      {
+        "year": "1970",
+        "title": "Banafee @ Bangunan UMNO",
+        "desc": "The first Banafee opens at Bangunan UMNO, Johor Bahru City, where the story begins.",
+        "img": "/images/heritage-1970.webp"
+      },
+      {
+        "year": "1980",
+        "title": "Banafee @ Jalan Ibrahim",
+        "desc": "The family expands with a second establishment on Jalan Ibrahim, Johor Bahru.",
+        "img": "/images/heritage-1980.webp"
+      },
+      {
+        "year": "1990",
+        "title": "Restoran Banafee @ Jalan Segget",
+        "desc": "Restoran Banafee opens on Jalan Segget, cementing the name in Johor's food scene.",
+        "img": "/images/heritage-1990.webp"
+      },
+      {
+        "year": "Today",
+        "title": "Banafee Xpress & Banafee Mart",
+        "desc": "From Kuala Lumpur to Saudi Arabia, the legacy grows into a modern halal food & retail group.",
+        "img": "/images/about-city-night.webp"
+      }
+    ]
+  },
+  "leadership": {
+    "eyebrow": "Leadership",
+    "title": "A family legacy, two generations strong.",
+    "people": [
+      {
+        "name": "Sheikh Abu Bakar bin Ahmad Banafee",
+        "role": "Founder of Banafee Restaurant",
+        "note": "The late patriarch, artist, activist and the origin of the Banafee name.",
+        "img": "/images/founder-sheikh.webp"
+      },
+      {
+        "name": "Datuk Shakib Abu Bakar Banafee",
+        "role": "Chairman",
+        "note": "Carrying the legacy forward and leading the group's modern era.",
+        "img": "/images/founder-shakib.webp"
+      },
+      {
+        "name": "Abu Bakar Banafee bin Shakib",
+        "role": "Executive Director",
+        "note": "Driving operations and Head of operations for the growth of next generation.",
+        "img": "/images/founder-abubakar.webp"
+      },
+      {
+        "name": "Davi Banafee bin Shakib",
+        "role": "Executive Director",
+        "note": "Leading operations, expansion and brand innovation.",
+        "img": "/images/founder-davi.webp"
+      }
+    ],
+    "teamTitle": "The team behind the brand",
+    "team": [
+      {
+        "name": "Azman Ali",
+        "role": "BW Manager"
+      }
+    ]
+  },
+  "market": {
+    "eyebrow": "Market Potential",
+    "title": "Halal is going mainstream. We're built for it.",
+    "stats": [
+      {
+        "value": 2,
+        "prefix": "$",
+        "suffix": " Trillion",
+        "label": "Projected global halal food industry"
+      },
+      {
+        "value": 500,
+        "prefix": "$",
+        "suffix": " Billion",
+        "label": "Global coffee industry by 2027"
+      },
+      {
+        "value": 100,
+        "prefix": "",
+        "suffix": " Outlets",
+        "label": "Expansion target within 2 years"
+      }
+    ],
+    "mart": {
+      "title": "Banafee Mart",
+      "trends": "The halal food market is growing rapidly, fueled by demand for ethical, high-quality, and convenient options. Shoppers are looking for modern, one-stop halal experiences.",
+      "audience": "Urban Muslims seeking trusted halal groceries, fresh meals, and everyday essentials, all in one place. Also appeals to health-conscious non-Muslims who value clean, quality food.",
+      "growth": "Primed to expand via new outlet openings, e-commerce, and private label products. As halal goes mainstream, Banafee Mart is positioned to lead as a modern halal retail brand."
+    },
+    "xpress": {
+      "title": "Banafee Xpress",
+      "trends": "Fast-casual dining is on the rise, with strong demand for quick, fresh, and halal-certified meals, reshaping urban food choices.",
+      "audience": "Busy professionals, students, and families seeking high-quality halal meals on the go. Also appeals to health-conscious non-Muslim customers.",
+      "growth": "Growth through outlets in malls, airports, and city centers, as well as delivery apps and digital platforms, with strong potential for local and global expansion."
+    },
+    "labels": {
+      "trends": "Industry Trends",
+      "audience": "Target Audience",
+      "growth": "Growth Opportunities"
+    }
+  },
+  "strategy": {
+    "eyebrow": "Strategic Mission",
+    "title": "Fast growth. Real impact.",
+    "sub": "Your investment in Banafee starts here.",
+    "outletTarget": "Outlets targeted within 2 years",
+    "accessibility": {
+      "title": "Accessibility",
+      "items": [
+        "Self-service touch kiosks",
+        "Grab & Go kiosks"
+      ]
+    },
+    "visibility": {
+      "title": "Visibility",
+      "items": [
+        "Premium outlets",
+        "F&B in malls",
+        "Food bus"
+      ]
+    },
+    "gtm": {
+      "title": "Go-to-Market Strategy",
+      "items": [
+        "Influencer Marketing",
+        "Content & UGC Marketing",
+        "Geo-targeted Local Advertising",
+        "Experiential Campaigns"
+      ]
+    },
+    "globalTitle": "Global ambitions",
+    "globalDesc": "Target markets across Asia Pacific, the Gulf and Europe: Malaysia, Singapore, Saudi Arabia, UAE, Qatar, Bahrain, Kuwait, Egypt, China, the United Kingdom and France."
+  },
+  "expansion": {
+    "eyebrow": "Investment Opportunity",
+    "title": "Eight formats. One growing brand.",
+    "sub": "From grab-and-go kiosks to premium flagship outlets, a format for every location and every investor.",
+    "menuLabel": "Menu",
+    "modelLabel": "Business Model",
+    "targetLabel": "Target",
+    "locationLabel": "Locations",
+    "types": [
+      {
+        "no": "01",
+        "name": "Kiosk Grab & Go",
+        "locations": "LRT/KTM stations · R&R Plus highways · Petrol stations",
+        "menu": "10% of foods",
+        "model": "CMA outlet",
+        "target": "2025–2026",
+        "img": "/images/outlet-kiosk.webp"
+      },
+      {
+        "no": "02",
+        "name": "Standard Grab & Go",
+        "locations": "Shopping malls · Office & commercial areas · Universities · Private hospitals",
+        "menu": "80% of foods",
+        "model": "CMA & self outlet",
+        "target": "2025–2026",
+        "img": "/images/outlet-grabgo.webp"
+      },
+      {
+        "no": "03",
+        "name": "Premium Outlet",
+        "locations": "Beaches & waterfronts · Tourist spots",
+        "menu": "100% menu",
+        "model": "Self outlet",
+        "target": "2025 onwards",
+        "img": "/images/outlet-premium.webp"
+      },
+      {
+        "no": "04",
+        "name": "Outlet in Mall",
+        "locations": "Shopping malls · Main stations · Airports",
+        "menu": "80% of foods",
+        "model": "CMA & self outlet",
+        "target": "2025",
+        "img": "/images/outlet-mall.webp"
+      },
+      {
+        "no": "05",
+        "name": "Premium Airport Outlet",
+        "locations": "KLIA / KLIA2 · JPO / GPO · KLCC, Pavilion, IOI City Mall",
+        "menu": "100% menu",
+        "model": "Self outlet",
+        "target": "2025",
+        "img": "/images/outlet-klia.webp"
+      },
+      {
+        "no": "06",
+        "name": "Coffee Shop Lot",
+        "locations": "Main cities · Shoplots surrounding malls",
+        "menu": "100% of foods",
+        "model": "CMA & self outlet",
+        "target": "2025",
+        "img": "/images/outlet-coffeeshop.webp"
+      },
+      {
+        "no": "07",
+        "name": "Mobilizing Food Truck",
+        "locations": "City centers & business districts · Events & festivals · Universities & offices · Tourist spots & parks · Residential areas",
+        "menu": "100% of foods",
+        "model": "Mobile outlet",
+        "target": "2025",
+        "img": "/images/outlet-foodtruck.webp"
+      },
+      {
+        "no": "08",
+        "name": "Smart Kiosk",
+        "locations": "Hospitals & clinics · Universities & schools · Offices & workspaces · Transportation hubs · Hotels & hostels · Gyms & sports centers · Malls & entertainment zones · Apartment lobbies",
+        "menu": "Grab-and-go selection",
+        "model": "Self outlet",
+        "target": "2026",
+        "img": "/images/outlet-vending.webp"
+      }
+    ],
+    "locationsTitle": "Proposed locations across Malaysia",
+    "locationsList": [
+      "Johor Bahru",
+      "Batu Pahat",
+      "Muar",
+      "Melaka",
+      "Negeri Sembilan",
+      "Lembah Klang",
+      "Kuala Lumpur",
+      "Putrajaya / Cyberjaya",
+      "Pulau Pinang"
+    ],
+    "packageTitle": "Franchisee Package for Xpress",
+    "packageDesc": "A low entry-requirement investment: approximately RM300,000 total project cost for a ±1,000 sq ft outlet, covering renovation, kitchen equipment, fittings & features, inventory, franchise fee, rental deposit and utilities.",
+    "packageCta": "Request the franchise kit"
+  },
+  "growth": {
+    "eyebrow": "Our Growth",
+    "title": "Built to scale into a global brand.",
+    "desc": "Banafee Xpress aims to exponentially grow its customer base by 2035, targeting a multiple increase compared to today. With strategic expansion plans, innovative marketing, and a focus on delivering unique, high-quality products, Banafee is poised to tap into new markets, attract a wider audience, and significantly boost customer engagement across regions, transforming into a global brand.",
+    "chart": [
+      {
+        "year": "2020",
+        "existing": 12,
+        "potential": 16
+      },
+      {
+        "year": "2025",
+        "existing": 30,
+        "potential": 42
+      },
+      {
+        "year": "2030",
+        "existing": 58,
+        "potential": 78
+      },
+      {
+        "year": "2035",
+        "existing": 82,
+        "potential": 100
+      }
+    ],
+    "legendExisting": "Existing",
+    "legendPotential": "Potential",
+    "forecastTitle": "5-Year Financial Forecast",
+    "forecastNote": "Banafee Enterprise Sdn. Bhd. · audited figures & projections",
+    "forecast": [
+      {
+        "label": "Projected capital investment",
+        "value": "RM 22.87M"
+      },
+      {
+        "label": "Projected 5-year revenue",
+        "value": "RM 121.65M"
+      },
+      {
+        "label": "Financial risk profile",
+        "value": "27% · Low"
+      }
+    ]
+  },
+  "model": {
+    "eyebrow": "Business Model",
+    "title": "One central kitchen. Consistent everywhere.",
+    "desc": "Maintaining standards across the brand: the main HQ central kitchen supplies every outlet through a controlled logistics chain, so every Banafee tastes like Banafee.",
+    "flow": [
+      "Receiving",
+      "Storage",
+      "Preparation",
+      "Cooking",
+      "Distribution"
+    ],
+    "chain": [
+      "Main HQ Central Kitchen",
+      "Logistics",
+      "Outlets",
+      "Consumers"
+    ]
+  },
+  "gallery": {
+    "eyebrow": "Our Footprint",
+    "title": "Open, growing, and going global.",
+    "hint1": "Scroll to reveal our footprint",
+    "items": [
+      {
+        "img": "/images/gallery-ampang-4.webp",
+        "label": "Banafee Mart @ Ampang"
+      },
+      {
+        "img": "/images/gallery-ciq-1.webp",
+        "label": "Banafee Xpress counter @ CIQ"
+      },
+      {
+        "img": "/images/gallery-ciq-2.webp",
+        "label": "Xpress café @ CIQ"
+      },
+      {
+        "img": "/images/gallery-ciq-3.webp",
+        "label": "Fresh bakery display"
+      },
+      {
+        "img": "/images/gallery-ciq-4.webp",
+        "label": "Serving customers daily"
+      },
+      {
+        "img": "/images/gallery-mart-1.webp",
+        "label": "Halal butchery counter"
+      },
+      {
+        "img": "/images/gallery-mart-2.webp",
+        "label": "Banafee Mart interior"
+      },
+      {
+        "img": "/images/gallery-mart-3.webp",
+        "label": "Banafee Mart grocery outlet"
+      },
+      {
+        "img": "/images/gallery-mart-4.webp",
+        "label": "FFU Banafee Mart · in progress"
+      },
+      {
+        "img": "/images/gallery-jpo-1.webp",
+        "label": "Banafee Luxury Express Café"
+      },
+      {
+        "img": "/images/gallery-jpo-2.webp",
+        "label": "Terrace · Xpress @ JPO"
+      },
+      {
+        "img": "/images/gallery-jpo-3.webp",
+        "label": "Xpress Café @ JPO"
+      },
+      {
+        "img": "/images/gallery-jpo-4.webp",
+        "label": "Johor Premium Outlets"
+      },
+      {
+        "img": "/images/gallery-mart-opening.webp",
+        "label": "Grand opening · Banafee Mart"
+      },
+      {
+        "img": "/images/gallery-expo.webp",
+        "label": "Banafee at a trade expo"
+      },
+      {
+        "img": "/images/gallery-storefront-night-1.webp",
+        "label": "Banafee flagship storefront by night"
+      },
+      {
+        "img": "/images/gallery-storefront-night-2.webp",
+        "label": "Banafee flagship storefront, street view"
+      },
+      {
+        "img": "/images/gallery-xpress-counter.webp",
+        "label": "Banafee Xpress counter"
+      },
+      {
+        "img": "/images/gallery-warung.webp",
+        "label": "Warung @ Banafee"
+      }
+    ]
+  },
+  "invest": {
+    "title": "100% sweet investment.",
+    "sub": "Join the Banafee Xpress revolution. Fast growth, real impact. Your investment in Banafee starts here.",
+    "cta": "Become a Franchise Partner"
+  },
+  "news": {
+    "eyebrow": "News & Stories",
+    "title": "The latest from Banafee.",
+    "readMore": "Read story",
+    "all": "View all stories",
+    "empty": "Stories coming soon.",
+    "back": "Back to all stories",
+    "minRead": "min read"
+  },
+  "contact": {
+    "eyebrow": "Contact",
+    "title": "Only for franchise & business partnership.",
+    "sub": "This number is for business and franchise matters only. For restaurant reservations and other enquiries, please see the number below.",
+    "addressLabel": "Head Office",
+    "address": "Lot 9022, Jalan Dato Abdullah Tahir, Taman Abad, 80300 Johor Bahru, Johor, Malaysia",
+    "whatsappLabel": "WhatsApp",
+    "whatsapp": "+60 11-1212 7707 · Banafee Xpress only",
+    "whatsappCta": "WhatsApp Xpress",
+    "emailLabel": "Email",
+    "email": "admin@banafeemart.com",
+    "hoursLabel": "Enquiries",
+    "hours": "Xpress Franchise · Partnership · Media"
+  },
+  "footer": {
+    "tagline": "Where Quality Meets Trust · since 1970.",
+    "explore": "Explore",
+    "brands": "Our Brands",
+    "legal": "Banafee Enterprise Sdn. Bhd. 200201001743 (569406-K) · Banafee Express Sdn. Bhd. 202001039764 (1396085-H)",
+    "rights": "All rights reserved."
+  },
+  "misc": {
+    "loading": "Loading",
+    "close": "Close",
+    "language": "Language",
+    "autoTranslated": "Machine-translated"
+  }
+}
