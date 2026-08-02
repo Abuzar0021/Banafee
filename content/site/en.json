@@ -32,9 +32,10 @@
   ],
   "about": {
     "eyebrow": "About Us",
-    "title": "Good food should be fast, fresh & full of heart.",
-    "p1": "At Banafee, we believe good food should be fast, fresh, and full of heart. Whether you're dining at Banafee Xpress or shopping at Banafee Mart, our goal is the same: to serve honest, halal food that brings people together.",
-    "p2": "Our chefs craft every dish using high-quality ingredients from trusted sources, ensuring cleanliness, flavor, and integrity in every bite. Banafee Xpress offers fast-casual meals with a home-cooked feel, while Banafee Mart provides a carefully selected range of halal products, from fresh bakery items to ready-made meals and pantry essentials.",
+    "title": "Our Story",
+    "p1": "Continuing the family's food heritage since 1970, the next generation began a new chapter of its own. The journey of Banafee Village began with a simple passion for creating a welcoming place where people could enjoy good food and memorable moments. After 8 years of dedication and serving our guests through Banafee Warung, we took a new step forward in 2010 with the opening of Banafee Village.",
+    "p2": "Built upon years of experience, trust, and support from our valued customers, Banafee Village represents the continuation of our commitment to providing a unique dining experience. What started as a humble warung grew into a place where tradition, hospitality, and togetherness come together.",
+    "p3": "Through every chapter of our journey, we remain grateful for the people who have been part of our story and continue to welcome every guest as part of the Banafee family.",
     "facts": [
       {
         "value": 1970,
@@ -160,6 +161,12 @@
         "img": "/images/heritage-1990.webp"
       },
       {
+        "year": "2010",
+        "title": "Banafee Village opens",
+        "desc": "The next generation continues the family legacy: after years serving guests through Banafee Warung, the family opens Banafee Village, carrying the name into a new chapter.",
+        "img": "/images/gallery-warung.webp"
+      },
+      {
         "year": "Today",
         "title": "Banafee Xpress & Banafee Mart",
         "desc": "From Kuala Lumpur to Saudi Arabia, the legacy grows into a modern halal food & retail group.",
@@ -197,12 +204,50 @@
       }
     ],
     "teamTitle": "The team behind the brand",
-    "team": [
-      {
-        "name": "Azman Ali",
-        "role": "BW Manager"
-      }
-    ]
+    "swipeHint": "Swipe to explore",
+    "orgChart": {
+      "chairman": { "name": "Shakib Banafee", "role": "Chairman" },
+      "directors": [
+        {
+          "name": "Abubakar Banafee",
+          "role": "Executive Director",
+          "managers": [
+            {
+              "name": "Rafie",
+              "role": "Head of Operation",
+              "staff": [
+                { "name": "Atika", "role": "HR" },
+                { "name": "Lydia", "role": "Head Account" },
+                { "name": "Alia", "role": "Assistant Account" },
+                { "name": "Shabano", "role": "AP & AR" },
+                { "name": "Nabil", "role": "Head of Purchasing" },
+                { "name": "Nail", "role": "Assistant Purchasing" }
+              ]
+            },
+            { "name": "Alex", "role": "General Manager" },
+            { "name": "Azman", "role": "Manager", "unit": "Banafee Warung" }
+          ]
+        },
+        {
+          "name": "Davi Banafee",
+          "role": "Executive Director",
+          "managers": [
+            {
+              "name": "Sayyed",
+              "role": "Manager",
+              "unit": "Banafee Ampang",
+              "staff": [
+                { "name": "Ali", "role": "HR" },
+                { "name": "Lisa", "role": "Account" },
+                { "name": "Shahril", "role": "Purchase" },
+                { "name": "Ismail", "role": "IT" }
+              ]
+            },
+            { "name": "Anik", "role": "Assistant Manager", "unit": "Banafee Ampang" }
+          ]
+        }
+      ]
+    }
   },
   "market": {
     "eyebrow": "Market Potential",
@@ -281,6 +326,7 @@
     "eyebrow": "Investment Opportunity",
     "title": "Eight formats. One growing brand.",
     "sub": "From grab-and-go kiosks to premium flagship outlets, a format for every location and every investor.",
+    "swipeHint": "Swipe to explore",
     "menuLabel": "Menu",
     "modelLabel": "Business Model",
     "targetLabel": "Target",
@@ -537,17 +583,39 @@
   },
   "contact": {
     "eyebrow": "Contact",
-    "title": "Only for franchise & business partnership.",
-    "sub": "This number is for business and franchise matters only. For restaurant reservations and other enquiries, please see the number below.",
+    "title": "The right line, for the right conversation.",
+    "sub": "Franchise enquiries, Banafee Mart, or Banafee Village reservations — each has its own WhatsApp line below, answered by the team that actually handles it.",
     "addressLabel": "Head Office",
     "address": "Lot 9022, Jalan Dato Abdullah Tahir, Taman Abad, 80300 Johor Bahru, Johor, Malaysia",
+    "viewOnMapsLabel": "View on Google Maps",
     "whatsappLabel": "WhatsApp",
     "whatsapp": "+60 11-1212 7707 · Banafee Xpress only",
-    "whatsappCta": "WhatsApp Xpress",
+    "whatsappOptions": [
+      {
+        "label": "Franchise & Partnership",
+        "number": "+60 11-1212 7707",
+        "note": "For franchise, partnership, and media enquiries."
+      },
+      {
+        "label": "Banafee Village (Johor Bahru)",
+        "number": "+60 14-872 5118",
+        "note": "For table reservations and dining enquiries."
+      },
+      {
+        "label": "Banafee Restaurant (Kuala Lumpur)",
+        "number": "+60 17-971 1766",
+        "note": "For Banafee Restaurant admin and general enquiries."
+      }
+    ],
     "emailLabel": "Email",
-    "email": "admin@banafeemart.com",
-    "hoursLabel": "Enquiries",
-    "hours": "Xpress Franchise · Partnership · Media"
+    "emailOptions": [
+      { "label": "Director", "email": "director@banafeegroup.com" },
+      { "label": "Accounts", "email": "accounts@banafeegroup.com" },
+      { "label": "Manager", "email": "manager@banafeegroup.com" },
+      { "label": "HR", "email": "hr@banafeegroup.com" },
+      { "label": "Purchasing", "email": "purchasing@banafeegroup.com" }
+    ],
+    "reassurance": "A member of the Banafee family reviews every enquiry personally — expect a real reply, not an automated one."
   },
   "footer": {
     "tagline": "Where Quality Meets Trust · since 1970.",
@@ -560,6 +628,7 @@
     "loading": "Loading",
     "close": "Close",
     "language": "Language",
-    "autoTranslated": "Machine-translated"
+    "autoTranslated": "Machine-translated",
+    "mapExpandHint": "Click to expand"
   }
 }
