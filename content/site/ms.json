@@ -32,9 +32,10 @@
   ],
   "about": {
     "eyebrow": "Tentang Kami",
-    "title": "Makanan yang baik harus pantas, segar & penuh kasih.",
-    "p1": "Di Banafee, kami percaya makanan yang baik harus pantas, segar dan penuh kasih. Sama ada anda menjamu selera di Banafee Xpress atau membeli-belah di Banafee Mart, matlamat kami tetap sama: menghidangkan makanan halal yang jujur dan menyatukan semua.",
-    "p2": "Chef kami menyediakan setiap hidangan menggunakan bahan berkualiti tinggi daripada sumber yang dipercayai, memastikan kebersihan, rasa dan integriti dalam setiap suapan. Banafee Xpress menawarkan hidangan pantas dengan sentuhan masakan rumah, manakala Banafee Mart menyediakan rangkaian produk halal terpilih, daripada bakeri segar hinggalah makanan siap dan keperluan dapur.",
+    "title": "Kisah Kami",
+    "p1": "Meneruskan warisan makanan keluarga sejak 1970, generasi seterusnya memulakan bab baharu mereka sendiri. Perjalanan Banafee Village bermula dengan semangat mudah untuk mencipta tempat mesra di mana orang ramai boleh menikmati makanan yang enak dan detik yang bermakna. Selepas 8 tahun berdedikasi melayani pelanggan kami melalui Banafee Warung, kami mengambil langkah baharu pada tahun 2010 dengan pembukaan Banafee Village.",
+    "p2": "Dibina atas pengalaman bertahun-tahun, kepercayaan, dan sokongan daripada pelanggan kami yang dihargai, Banafee Village mewakili kesinambungan komitmen kami untuk menyediakan pengalaman bersantap yang unik. Apa yang bermula sebagai sebuah warung yang sederhana berkembang menjadi tempat di mana tradisi, keramahan, dan kebersamaan bertemu.",
+    "p3": "Melalui setiap bab perjalanan kami, kami tetap bersyukur kepada mereka yang telah menjadi sebahagian daripada kisah kami dan terus mengalu-alukan setiap tetamu sebagai sebahagian daripada keluarga Banafee.",
     "facts": [
       {
         "value": 1970,
@@ -160,6 +161,12 @@
         "img": "/images/heritage-1990.webp"
       },
       {
+        "year": "2010",
+        "title": "Banafee Village dibuka",
+        "desc": "Generasi seterusnya meneruskan legasi keluarga: selepas bertahun-tahun melayani pelanggan melalui Banafee Warung, keluarga membuka Banafee Village, membawa nama itu ke bab yang baharu.",
+        "img": "/images/gallery-warung.webp"
+      },
+      {
         "year": "Kini",
         "title": "Banafee Xpress & Banafee Mart",
         "desc": "Dari Kuala Lumpur ke Arab Saudi, legasi berkembang menjadi kumpulan makanan & runcit halal moden.",
@@ -197,12 +204,50 @@
       }
     ],
     "teamTitle": "Pasukan di sebalik jenama",
-    "team": [
-      {
-        "name": "Azman Ali",
-        "role": "Pengurus BW"
-      }
-    ]
+    "swipeHint": "Leret untuk terokai",
+    "orgChart": {
+      "chairman": { "name": "Shakib Banafee", "role": "Pengerusi" },
+      "directors": [
+        {
+          "name": "Abubakar Banafee",
+          "role": "Pengarah Eksekutif",
+          "managers": [
+            {
+              "name": "Rafie",
+              "role": "Ketua Operasi",
+              "staff": [
+                { "name": "Atika", "role": "HR" },
+                { "name": "Lydia", "role": "Ketua Akaun" },
+                { "name": "Alia", "role": "Penolong Akaun" },
+                { "name": "Shabano", "role": "AP & AR" },
+                { "name": "Nabil", "role": "Ketua Pembelian" },
+                { "name": "Nail", "role": "Penolong Pembelian" }
+              ]
+            },
+            { "name": "Alex", "role": "Pengurus Besar" },
+            { "name": "Azman", "role": "Pengurus", "unit": "Banafee Warung" }
+          ]
+        },
+        {
+          "name": "Davi Banafee",
+          "role": "Pengarah Eksekutif",
+          "managers": [
+            {
+              "name": "Sayyed",
+              "role": "Pengurus",
+              "unit": "Banafee Ampang",
+              "staff": [
+                { "name": "Ali", "role": "HR" },
+                { "name": "Lisa", "role": "Akaun" },
+                { "name": "Shahril", "role": "Pembelian" },
+                { "name": "Ismail", "role": "IT" }
+              ]
+            },
+            { "name": "Anik", "role": "Penolong Pengurus", "unit": "Banafee Ampang" }
+          ]
+        }
+      ]
+    }
   },
   "market": {
     "eyebrow": "Potensi Pasaran",
@@ -281,6 +326,7 @@
     "eyebrow": "Peluang Pelaburan",
     "title": "Lapan format. Satu jenama berkembang.",
     "sub": "Daripada kiosk grab-and-go hingga cawangan premium, ada format untuk setiap lokasi dan setiap pelabur.",
+    "swipeHint": "Leret untuk terokai",
     "menuLabel": "Menu",
     "modelLabel": "Model Perniagaan",
     "targetLabel": "Sasaran",
@@ -537,17 +583,39 @@
   },
   "contact": {
     "eyebrow": "Hubungi",
-    "title": "Khusus untuk francais & perkongsian perniagaan.",
-    "sub": "Nombor ini khusus untuk urusan perniagaan dan francais sahaja. Untuk tempahan meja restoran dan pertanyaan lain, sila lihat nombor di bawah.",
+    "title": "Talian yang tepat, untuk perbualan yang tepat.",
+    "sub": "Pertanyaan francais, Banafee Mart, atau tempahan Banafee Village — setiap satu ada talian WhatsApp tersendiri di bawah, dijawab oleh pasukan yang benar-benar mengendalikannya.",
     "addressLabel": "Ibu Pejabat",
     "address": "Lot 9022, Jalan Dato Abdullah Tahir, Taman Abad, 80300 Johor Bahru, Johor, Malaysia",
+    "viewOnMapsLabel": "Lihat di Google Maps",
     "whatsappLabel": "WhatsApp",
     "whatsapp": "+60 11-1212 7707 · Khusus Banafee Xpress",
-    "whatsappCta": "WhatsApp Xpress",
+    "whatsappOptions": [
+      {
+        "label": "Francais & Perkongsian",
+        "number": "+60 11-1212 7707",
+        "note": "Untuk pertanyaan francais, perkongsian, dan media."
+      },
+      {
+        "label": "Banafee Village (Johor Bahru)",
+        "number": "+60 14-872 5118",
+        "note": "Untuk tempahan meja dan pertanyaan santapan."
+      },
+      {
+        "label": "Banafee Restaurant (Kuala Lumpur)",
+        "number": "+60 17-971 1766",
+        "note": "Untuk urusan pentadbiran dan pertanyaan am Banafee Restaurant."
+      }
+    ],
     "emailLabel": "E-mel",
-    "email": "admin@banafeemart.com",
-    "hoursLabel": "Pertanyaan",
-    "hours": "Francais Xpress · Perkongsian · Media"
+    "emailOptions": [
+      { "label": "Pengarah", "email": "director@banafeegroup.com" },
+      { "label": "Akaun", "email": "accounts@banafeegroup.com" },
+      { "label": "Pengurus", "email": "manager@banafeegroup.com" },
+      { "label": "Sumber Manusia (HR)", "email": "hr@banafeegroup.com" },
+      { "label": "Pembelian", "email": "purchasing@banafeegroup.com" }
+    ],
+    "reassurance": "Setiap pertanyaan disemak sendiri oleh ahli keluarga Banafee — anda akan menerima balasan sebenar, bukan balasan automatik."
   },
   "footer": {
     "tagline": "Di Mana Kualiti Bertemu Amanah · sejak 1970.",
@@ -560,6 +628,7 @@
     "loading": "Memuatkan",
     "close": "Tutup",
     "language": "Bahasa",
-    "autoTranslated": "Terjemahan mesin"
+    "autoTranslated": "Terjemahan mesin",
+    "mapExpandHint": "Klik untuk kembang"
   }
 }
